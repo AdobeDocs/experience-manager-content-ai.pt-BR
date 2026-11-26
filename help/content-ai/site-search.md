@@ -17,9 +17,9 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: fb7ec4db1f4d90acc88b594de4c3e4ca720be2df
-workflow-type: ht
-source-wordcount: '1458'
+source-git-commit: 35b7b1df6d1a050979dd0f79429540cb054ef32e
+workflow-type: tm+mt
+source-wordcount: '1437'
 ht-degree: 100%
 ---
 
@@ -99,7 +99,7 @@ Há dois componentes que podem adicionar pesquisa a uma página, desenvolvidos c
 | | Pesquisa rápida (v3) com Pesquisa semântica | Pesquisa com IA de conteúdo do AEM |
 | --- | --- | --- |
 | Foundation | Componente principal de Pesquisa rápida existente, atualizado para v3 | Novo componente independente — chama as APIs da IA de conteúdo diretamente |
-| Origem de conteúdo | O conteúdo existente do site, já em um índice, foi enriquecido para correspondência semântica | Uma origem de IA de conteúdo (Etapa 1a ou 1b) |
+| Fonte de conteúdo | O conteúdo existente do site, já em um índice, foi enriquecido para correspondência semântica | Uma origem de IA de conteúdo (Etapa 1a ou 1b) |
 | Resposta generativa | Não — melhora apenas a qualidade da correspondência da lista de resultados existente | Sim — resumo opcional gerado por IA com fontes e um aviso de isenção de responsabilidade |
 | Melhor ajuste | Sites que já usam a Pesquisa rápida e querem uma atualização incremental e mais simples | O componente recomendado para aproveitar todo o conjunto de recursos da IA de conteúdo — pesquisa semântica, pesquisa generativa e pesquisa em linguagem natural (NLS) |
 
@@ -124,9 +124,6 @@ A Pesquisa com IA de conteúdo do AEM é um Componente principal do [!DNL AEM] q
 
 >[!VIDEO](https://video.tv.adobe.com/v/3497308)
 
->[!NOTE]
->
->Os recursos de pesquisa generativa são adquiridos separadamente por meio de um SKU de IA. Entre em contato com seu representante de vendas da Adobe para habilitar esse recurso para sua conta.
 
 ### Pré-requisitos {#gensearch-prerequisites}
 
