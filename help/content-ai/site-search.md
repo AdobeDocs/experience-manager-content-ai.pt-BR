@@ -18,7 +18,7 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: 35b7b1df6d1a050979dd0f79429540cb054ef32e
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '1437'
 ht-degree: 100%
 ---
@@ -77,7 +77,7 @@ Use esse caminho se ainda não tiver um índice de pesquisa para o site. O próp
    | **[!UICONTROL Excluir URLs]** | *(Opcional)* padrões de URL a serem ignorados durante o rastreamento. |
    | **[!UICONTROL Frequência de atualização]** | Semanalmente, diariamente, 4 vezes ao dia, a cada 60 min ou a cada 15 min. |
 
-1. Selecione **[!UICONTROL Criar fonte]**. A aquisição é iniciada automaticamente e a fonte é movida para **Indexação**.
+1. Selecione **[!UICONTROL Criar origem]**. A aquisição é iniciada automaticamente e a fonte é movida para **Indexação**.
 1. Monitore o status até que ele atinja **Disponível**:
 
    | Status | Significado |
@@ -98,8 +98,8 @@ Há dois componentes que podem adicionar pesquisa a uma página, desenvolvidos c
 
 | | Pesquisa rápida (v3) com Pesquisa semântica | Pesquisa com IA de conteúdo do AEM |
 | --- | --- | --- |
-| Foundation | Componente principal de Pesquisa rápida existente, atualizado para v3 | Novo componente independente — chama as APIs da IA de conteúdo diretamente |
-| Fonte de conteúdo | O conteúdo existente do site, já em um índice, foi enriquecido para correspondência semântica | Uma origem de IA de conteúdo (Etapa 1a ou 1b) |
+| Base | Componente principal de Pesquisa rápida existente, atualizado para v3 | Novo componente independente — chama as APIs da IA de conteúdo diretamente |
+| Origem de conteúdo | O conteúdo existente do site, já em um índice, foi enriquecido para correspondência semântica | Uma origem de IA de conteúdo (Etapa 1a ou 1b) |
 | Resposta generativa | Não — melhora apenas a qualidade da correspondência da lista de resultados existente | Sim — resumo opcional gerado por IA com fontes e um aviso de isenção de responsabilidade |
 | Melhor ajuste | Sites que já usam a Pesquisa rápida e querem uma atualização incremental e mais simples | O componente recomendado para aproveitar todo o conjunto de recursos da IA de conteúdo — pesquisa semântica, pesquisa generativa e pesquisa em linguagem natural (NLS) |
 
